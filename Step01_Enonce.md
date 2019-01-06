@@ -1,9 +1,9 @@
 # Register - Analyse et mise en place du projet
 ## Objectif
-Dans cette étape de réalisation nous allons réceptionner du code existant. Il s'agira de l'étudier et de faire une analyse de la situation actuelle. Nous allons également expérimenter la librairie graphique ```Bootstrap```.
+Dans cette étape de réalisation nous allons récéptionner du code existant. Il s'agira de l'étudier et de faire une analyse de la situation actuelle. Nous allons également expérimenter la librairie graphique ```Bootstrap```.
 
 ## Préparation de l'environnement
-Vous trouverez sous ci-dessous les sources à récupérer pour débuter le travail d'analyse.
+Vous trouverez ci-dessous les sources à récupérer pour débuter le travail d'analyse.
 
 * un fichier ```form_register.php```. Il s'agit du prototype de formulaire à étudier.
 * une archive compressée, ```bootstrap.zip```. Il s'agit d'une librairie graphique qui nous aidera à améliorer le rendu visuel de notre application.
@@ -14,9 +14,9 @@ Placez les deux sources dans un même projet Php de votre IDE. En ouvrant le for
 
 ## Un peu de théorie
 ### Bootstrap - généralités
-Bootstrap est composé l'éléments ```css``` et ```javascript``` permettant un gain de temps important lors de réalisation d'IHM pour le web.
+Bootstrap est composé d'éléments ```css``` et ```javascript``` permettant un gain de temps important lors de réalisation d'IHM pour le web.
 
-De nombreux classes y ont été intégrées. Elles permettent, simplement en les référencants, d'améliorer la qualité des composants graphiques html.
+De nombreux classes y ont été intégrées. Elles permettent, simplement en les référençant, d'améliorer la qualité des composants graphiques html.
 
 Voici la structure de ```Bootstrap``` après l'avoir téléchargée depuis le site du fournisseur:
 
@@ -37,12 +37,13 @@ Voici un exemple:
 ### Déclaration des classes de styles
 Ensuite il faut déclarer les différentes classes de styles que l'on désire activer pour les composants grahiques de notre IHM.
 
-Voici un exemple:
-
-    <div class="form-group">
-      <label for="pseudo">Pseudo *</label>
-      <input type="text" class="form-control" id="pseudo" aria-describedby="pseudoHelp" placeholder="Enter pseudo" required>
+Voici un exemple avec le "checkBox" pour la newsletter:
+```html
+    <div class="form-check">
+      <input type="checkbox" class="form-check-input" id="checkNewsLetter">
+      <label class="form-check-label" for="checkNewsLetter">Newsletter</label>
     </div>
+```
 
 Dans notre projet, les classes suivantes vont être utilisées ainsi en fonction des différents composants graphiques:
 

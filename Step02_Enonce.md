@@ -1,12 +1,12 @@
 # Register - Step 02
 ## Objectif
-Cette étape de réalisation nous allons améliorer le formulaire. Nous allons travailler la transmission d'information entre le client et le serveur Php.
+Dans cette étape de réalisation nous allons améliorer le formulaire. Nous allons travailler la transmission d'information entre le client et le serveur Php.
 
 ## Préparation de l'environnement
 Nous continuons sur les mêmes fichiers que précédemment.
 
 ## Un peu de théorie
-Le ```Php``` implémente deux possibilités pour faire dialoguer le client Php avec le serveur. Pour ce projet nous allons avoir besoin des deux.
+Le ```Php``` implémente deux possibilités pour faire dialoguer le client ```Php``` avec le serveur. Pour ce projet nous allons avoir besoin des deux.
 
 Il s'agit des méthodes [POST](http://php.net/manual/en/reserved.variables.post.php) et [GET](http://php.net/manual/en/reserved.variables.get.php).
 
@@ -20,30 +20,41 @@ Etudions ce code html:
 <form action='saveForm.php' method='post'>
     Name:   <input type="text" name="name"> <br>
     E-mail: <input type="email" name="email"> <br>
-    <input type="submit">
+    <button type="submit">Valider</button>
 </form>
 ```
 <form action='saveForm.php' method='post'>
     Name:   <input type="text" name="name"> <br>
     E-mail: <input type="email" name="email"> <br>
-    <input type="submit">
+    <button type="submit">Valider</button>
 </form>
 <br>
-* Le formulaire a besoin d'une action, ```action=”saveForm.php”```. Action qui sera celle réalisée pour récupérer le contenu du formulaire. L'action est en faite une référence, une destination vers laquelle le formulaire va être transmis pour post-traitement (traitement après envoi).
 
-*   l'action est en lien avec une méthode de tranmission. Comme vu précédemment, nous allons opter pour transmettre les données via POST, ```method='post'```.
+*   Le formulaire a besoin d'une action, ```action=”saveForm.php”```. Action qui sera celle réalisée pour récupérer le contenu du formulaire. L'action est en faite une référence, une destination vers laquelle le formulaire va être transmis pour post-traitement (traitement après envoi).
 
-* le contenu du formulaire,  <br> ```html <input type="text" name="name"> <br>
-    E-mail: <input type="text" name="email"> <br>```
+*   l'action est en lien avec une méthode de transmission. Comme vu précédemment, nous allons opter pour transmettre les données via la méthode POST, ```method='post'```. Pour que l'attribut soit correctement identifié, il faut lui attribuer un nom, comme suit:
+
+```html
+    <input type="email" id="inputEmail" name="inputEmail">
+```
+
+* le contenu du formulaire,  <br> 
+```html 
+    Name : <input type="text" name="name"> <br>
+    E-mail: <input type="text" name="email"> <br>
+```
 
 *   pour finir, un bouton permettant de soumettre le formulaire au serveur PHP, 
-    ```html <input type="submit">```.
+```html
+    <button type="submit">Valider</button>
+```
 
 Nous implémenterons, pour d'autres besoins, une transmission via GET, dans l'étape qui suivra.
 
 ## Livrables à réaliser
-1) en partant du fichier ```form_register.php``` et de la théorie présentée ci-dessus, faites en sorte que le formulaire transmette le contenu des champs utilisés par l'utilisateur au server Php via ```POST```
-2) créer le fichier php qui sera responsable du post-traitement (après envoi)
+1) en partant du fichier ```form_register.php``` et de la théorie présentée ci-dessus, faites en sorte que le formulaire transmette le contenu des champs utilisés par l'utilisateur au server Php via ```POST```.
+
+2) créer le fichier php qui sera responsable du post-traitement (après envoi). Utiliser le debuger pour observer le contenu de la variable. Avons-nous bien tous les champs saisis par l'utilisateur ?
 
 3) configurer votre environnement de développement pour pouvoir observer le contenu des variables globales 
 

@@ -7,7 +7,7 @@
 ![MandatoryFields](./img/mandatoryFields.PNG)
 4) observez les types de champs utilisés
 ![FieldTypes](./img/fieldType.PNG)
-5) mettez en évidence les éventuelles erreurs du formulaires et proposez des solutions pour y remédier
+5) mettez en évidence les éventuelles erreurs du formulaire et proposez des solutions pour y remédier
 ```Le champs "newsletter" était mentionné obligatoire. Ceci empêche l'envoi du formulaire si l'utilisateur ne désire pas la newsletter```
 
 6) référencez ```Bootstrap``` afin que les classes ```css``` mentionnées dans le formulaire soient correctement exploitées par l'IHM

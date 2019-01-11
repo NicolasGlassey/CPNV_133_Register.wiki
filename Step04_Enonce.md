@@ -9,7 +9,7 @@ Nous continuons sur les mêmes fichiers que précédemment.
 Une base donnée reste, dans la majeure partie des cas, une excellente option pour garantir la persistence de données. Pour notre projet, nous allons nous contenter de sauvegarder notre nouvel arrivant sur le site dans un fichier plat. Le format JSON va être utilisé.
 
 ### JSON dans notre projet
-Voici le résultat que nous devons obtennir à la fin de cette étape.
+Voici le résultat que nous devons obtenir à la fin de cette étape.
 
 ```json
 [  

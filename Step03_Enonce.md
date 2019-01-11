@@ -6,16 +6,16 @@ Dans cette étape de réalisation nous travaillons l'architecture de notre appli
 Nous continuons sur les mêmes fichiers que précédemment.
 
 ## Un peu de théorie
-En fonction de type d'application que l'on réalise en tant que développeurs, on tente à chaque fois de s'inspirer des bonnes pratiques. Dans le métier de développement, il est coutume de suivre les patrons de conception (design pattern).
+En fonction de type d'application que l'on réalise en tant que développeurs, on tente à chaque fois de s'inspirer des bonnes pratiques. Dans le métier de développement, il est coutume de suivre les patrons de conception (design patterns).
 
 ### Le patron de conception MVC
 Le MVC est un patron de conception de type architecture. Il régit les interactions entre l'interface utilisateur (UI) et la couche applicative. Il utilise une couche intermédiaire, le contrôleur, afin de gérer le flux entre la vue et le modèle.
 
-Le modèle quant à lui rassemble la logique métier (buisness logic) et les mécanismes d'accès aux données applicatives.
+Le modèle quant à lui rassemble la logique métier (business logic) et les mécanismes d'accès aux données applicatives.
 
 ![mvcIntro](./img/mvcIntro.PNG)
 
-### MVC est notre projet
+### MVC et notre projet
 Il vous est demandé de créer l'arborescence suivante:
 
 ![projectTree](./img/mvcInProject.PNG)
@@ -51,5 +51,7 @@ if (isset($_GET['action'])) {
 2) intégrez le prototype du fichier ```index.php``` et compléter la logique présentée sous forme de diagramme de flux,
 
 3) créez et intégrez le ```controleur.php```. Pour l'instant il ne doit implémenter qu'une seule fonction qui reçoit en paramètre tous les champs du formulaire.
+
+4) créez et intégrer le ```dataRegister.php```. Pour l'instant ce fichier n'implémente aucun code autre que son entête.
 
 4) veillez à ne pas avoir de regression dans votre projet (ne pas déstabiliser ce qui fonctionnait précédemment).

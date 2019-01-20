@@ -1,12 +1,14 @@
 # Register - Step 04
 ## Objectif
-Cette étape de réalisation il nous reste à sauvegarder les données que l'on a récupéré précédemment.
+Cette étape de réalisation il nous reste à sauvegarder les données que l'on a récupérées précédemment.
 
 ## Préparation de l'environnement
-Nous continuons sur les mêmes fichiers que précédemment.
+Nous continuons sur les mêmes fichiers qu'à la fin de l'étape 3.
 
 ## Un peu de théorie
-Une base donnée reste, dans la majeure partie des cas, une excellente option pour garantir la persistence de données. Pour notre projet, nous allons nous contenter de sauvegarder notre nouvel arrivant sur le site dans un fichier plat. Le format JSON va être utilisé.
+Une base de donnée reste, dans la majeure partie des cas, une excellente option pour garantir la persistence de données. Dans notre cas, la manipulation de base de données ne fait -encore- partie de nos compétence.
+
+Nous allons opter pour sauvegarder notre nouvel arrivant sur le site dans un fichier plat. Le format JSON va être utilisé.
 
 ### JSON dans notre projet
 Voici le résultat que nous devons obtenir à la fin de cette étape.
@@ -21,12 +23,12 @@ Voici le résultat que nous devons obtenir à la fin de cette étape.
 ]
 ```
 
-Note : Un répetoire supplémentaire est appelé a être créé dans notre projet afin de pouvoir créer le fichier suivant : [Projet]\data\register.json.
+Note : Un répetoire supplémentaire est appelé a être créé dans notre projet afin de pouvoir utiliser le chemin suivant : [Projet]\data\register.json.
 
 ### Ecriture du fichier
 Nous avons utilisé dès le projet "logger" des fonctions permettant d'intéragir avec un fichier plat.
 
-Ces fonctions vont pouvoir être réutilisées tel quel. Nénanmoins pour formater notre contenu à écrire en JSON il va falloir "encoder" nos données avant de les écrire dans le fichier.
+Ces fonctions vont pouvoir être réutilisées tel quel. Néanmoins pour formater notre contenu à écrire en JSON il va falloir "encoder" nos données avant de les écrire dans le fichier.
 
 Etudions ce code Php:
 
@@ -42,13 +44,12 @@ Etudions ce code Php (qui provient du modèle):
 ```php
 function extractRegister($arrayInputUserForm)
 {
-    $pseudo = $arrayInputUserForm['inputPseudo'];//How we can extract a value from an array usind its name
+    $pseudo = $arrayInputUserForm['inputPseudo'];//How we can extract a value from an array using its name (refer to the form name given)
 
-    $newRegisterTemp = array($pseudo);//TODO add other text fields
+    $newRegisterTemp = array($pseudo);//TODO add missing register text field
     return $newRegisterTemp;
 }
 ```
-
 
 ## Livrables à réaliser
 1) coder au niveau du modèle la ou les méthodes qui nous permettront d'extraire les valeurs du tableau contenant la saisie de l'utilisateur

@@ -1,6 +1,6 @@
 # Register - Step 04
 ## Objectif
-Cette étape de réalisation il nous reste à sauvegarder les données que l'on a récupérées précédemment.
+Pour cette dernière et ultime étape de réalisation, il nous reste à sauvegarder les données que l'on a récupérées précédemment.
 
 ## Préparation de l'environnement
 Nous continuons sur les mêmes fichiers qu'à la fin de l'étape 3.
@@ -36,9 +36,9 @@ Etudions ce code Php:
     $encodedRegister = json_encode($registerToWrite);
 ```
 
-Vous remarquer que nous faisons appel à une fonction existante dans le frameword Php, ```json_encode``` qui prend en paramètre un tableau de ```string```.
+Vous remarquer que nous faisons appel à une fonction existante dans le framework Php, ```json_encode``` qui prend en paramètre un tableau de ```string```.
 
-Comment obtenir ce tableau contenu la saisie de l'utilisateur récupéré via le formulaire ?
+Comment obtenir ce tableau contenant la saisie de l'utilisateur récupéré via le formulaire ?
 
 Etudions ce code Php (qui provient du modèle):
 ```php
